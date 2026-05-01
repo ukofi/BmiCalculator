@@ -62,7 +62,7 @@ BmiCalculator/
 ## How to Run
 
 ### Requirements
-- .NET 8 SDK — download from [dotnet.microsoft.com](https://dotnet.microsoft.com/download)
+- .NET 10 SDK — download from [dotnet.microsoft.com](https://dotnet.microsoft.com/download)
 - Visual Studio 2022 or VS Code with C# extension
 
 ### Steps
@@ -91,7 +91,7 @@ http://localhost:5000
 
 ## Technologies Used
 
-- ASP.NET Core MVC (.NET 8)
+- ASP.NET Core MVC (.NET 10)
 - C#
 - Razor Views
 - HTML5 and CSS3
